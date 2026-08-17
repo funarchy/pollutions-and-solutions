@@ -21,16 +21,18 @@ cite them; they decide nothing.
   — the software implementation: typed issues, enforcement
   automation, one accountable owner, rotating assignees, bound
   tasks.
-- [funarchy/org research/problem-first-prior-art.md](https://github.com/funarchy/org/blob/main/research/problem-first-prior-art.md)
-  — prior art: Godot proposals ("Don't write 'I need flour', write
-  'I want to bake a cake'"), problem-first issue templates, Shape
-  Up, RFC and RFD processes, public roadmaps, open finances.
-  Headline finding: problem-first *templates* are widespread, but
-  nobody combines problem-first public work with public decisions
-  and reporting against problem disappearance.
-- [funarchy/org research/ownership-models.md](https://github.com/funarchy/org/blob/main/research/ownership-models.md)
-  — steward-ownership prior art; adjacent to the methodology, not
-  part of it.
+- funarchy/org `research/problem-first-prior-art.md` (in review on
+  [funarchy/org PR #6](https://github.com/funarchy/org/pull/6/files);
+  not yet on main) — prior art: Godot proposals ("Don't write 'I
+  need flour', write 'I want to bake a cake'"), problem-first issue
+  templates, Shape Up, RFC and RFD processes, public roadmaps, open
+  finances. Headline finding: problem-first *templates* are
+  widespread, but nobody combines problem-first public work with
+  public decisions and reporting against problem disappearance.
+- funarchy/org `research/ownership-models.md` (in review on
+  [funarchy/org PR #6](https://github.com/funarchy/org/pull/6/files);
+  not yet on main) — steward-ownership prior art; adjacent to the
+  methodology, not part of it.
 
 ## Funexpected internals (private, in production)
 

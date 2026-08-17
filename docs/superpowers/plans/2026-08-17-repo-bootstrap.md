@@ -805,7 +805,7 @@ Run:
 ```bash
 for f in $(find . -name '*.md' -not -path './.git/*'); do
   d=$(dirname "$f")
-  grep -o '](\([^)#]*\.md\|[^)#:]*/\))' "$f" | sed 's/^](//;s/)$//' | while read -r t; do
+  grep -o '](\([^)#]*\.md\|[^)#:]*/\))' "$f" | sed 's/^](//;s/)$//' | grep -v '^http' | while read -r t; do
     [ -e "$d/$t" ] || echo "BROKEN: $f -> $t"
   done
 done
