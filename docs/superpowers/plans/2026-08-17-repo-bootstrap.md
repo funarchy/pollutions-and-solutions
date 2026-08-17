@@ -10,7 +10,7 @@
 
 **Spec:** `docs/superpowers/specs/2026-08-17-repo-bootstrap-design.md`
 
-**Privacy rule (applies to every task):** the production implementation lives in a private repository. No file may contain its name or the retired methodology name. The forbidden strings are the private repo's name and the word for a relay stick; Task 7 greps for them. Refer to private material only as "Funexpected internals".
+**Privacy rule (applies to every task):** the production implementation lives in a private repository. No file may contain its name or the retired methodology name. The forbidden patterns live in the untracked `.privacy-patterns` file at the repo root (machine-local, gitignored, so the published tree never contains them); Task 7 greps with it. Refer to private material only as "Funexpected internals".
 
 ---
 
@@ -779,9 +779,8 @@ git commit -m "Map the public and private sources feeding the book"
 
 - [ ] **Step 1: Privacy grep — no private repo name, no retired methodology name**
 
-Run: `grep -riE 'futura|baton' . --include='*.md' --exclude-dir=docs`
-Expected: no output. (`docs/` is excluded because this plan names
-the patterns; the spec and plan were checked by hand.) If anything
+Run: `grep -riEf .privacy-patterns . --include='*.md' --exclude-dir=docs`
+Expected: no output. (`docs/` was reviewed by hand.) If anything
 matches, rewrite the offending line to say "Funexpected internals"
 (or drop the reference) and note the fix in the commit message.
 

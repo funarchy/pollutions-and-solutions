@@ -6,29 +6,31 @@ cite them; they decide nothing.
 
 ## Public sources
 
-- funarchy/org `03-amendment-process.md` — the tool-neutral telling
-  as used for governance: the power argument (prescribing solutions
-  is a form of authority; describing problems is not), the boundary
-  rule (changes a rule → pollution; applies a rule → decision), the
-  durable-record rule, the decider's checklist, governance-health
-  red flags.
-- funarchy/org `products/02-pollutions-n-solutions.md` — the
-  methodology as a product: the three-way power split (reporter owns
-  the observation, proposer owns the answer, decider owns only the
-  verdict), the agent-age argument, and the explicit claim that this
-  is not a software methodology.
-- funarchy/org `products/04-rpps.md` — the software implementation:
-  typed issues, enforcement automation, one accountable owner,
-  rotating assignees, bound tasks.
-- funarchy/org `research/problem-first-prior-art.md` — prior art:
-  Godot proposals ("Don't write 'I need flour', write 'I want to
-  bake a cake'"), problem-first issue templates, Shape Up, RFC and
-  RFD processes, public roadmaps, open finances. Headline finding:
-  problem-first *templates* are widespread, but nobody combines
-  problem-first public work with public decisions and reporting
-  against problem disappearance.
-- funarchy/org `research/ownership-models.md` — steward-ownership
-  prior art; adjacent to the methodology, not part of it.
+- [funarchy/org 03-amendment-process.md](https://github.com/funarchy/org/blob/main/03-amendment-process.md)
+  — the tool-neutral telling as used for governance: the power
+  argument (prescribing solutions is a form of authority; describing
+  problems is not), the boundary rule (changes a rule → pollution;
+  applies a rule → decision), the durable-record rule, the decider's
+  checklist, governance-health red flags.
+- [funarchy/org products/02-pollutions-n-solutions.md](https://github.com/funarchy/org/blob/main/products/02-pollutions-n-solutions.md)
+  — the methodology as a product: the three-way power split
+  (reporter owns the observation, proposer owns the answer, decider
+  owns only the verdict), the agent-age argument, and the explicit
+  claim that this is not a software methodology.
+- [funarchy/org products/04-rpps.md](https://github.com/funarchy/org/blob/main/products/04-rpps.md)
+  — the software implementation: typed issues, enforcement
+  automation, one accountable owner, rotating assignees, bound
+  tasks.
+- [funarchy/org research/problem-first-prior-art.md](https://github.com/funarchy/org/blob/main/research/problem-first-prior-art.md)
+  — prior art: Godot proposals ("Don't write 'I need flour', write
+  'I want to bake a cake'"), problem-first issue templates, Shape
+  Up, RFC and RFD processes, public roadmaps, open finances.
+  Headline finding: problem-first *templates* are widespread, but
+  nobody combines problem-first public work with public decisions
+  and reporting against problem disappearance.
+- [funarchy/org research/ownership-models.md](https://github.com/funarchy/org/blob/main/research/ownership-models.md)
+  — steward-ownership prior art; adjacent to the methodology, not
+  part of it.
 
 ## Funexpected internals (private, in production)
 
