@@ -53,16 +53,46 @@ it exists and what it proved. No names, no paths.
   larger work, append-only plans (deviations are appended, so review
   compares plan against actual), and a "shippable" definition.
 
+## Research notes
+
+- [claims-audit.md](claims-audit.md) (2026-08-17) — the first
+  research task, done: audits every claim in
+  [#1](../forum-drafts/0001-the-problem.md) against the field.
+  Headlines: the solution-first claim survives only as a practice
+  claim (prescriptions are orthodox; execution artifacts decay into
+  task lists); "not re-integrated" is false for shops, movements,
+  and education as stated; the agent-era solution flood is
+  documented fact (curl, arXiv, Wikipedia); no named methodology
+  has changed its input from solutions to problems — the closest is
+  Ghostty's unnamed accepted-issue gate; no software ships
+  problem-as-object + bound solutions + disappearance-verified
+  closure + open cross-domain use together. Its suggested edits
+  were applied in the 2026-08-18 rewrite of #1; the note itself is
+  written in the book's voice.
+- [the-gate.md](the-gate.md) (2026-08-18) — genealogy of the
+  "no solution without an accepted problem" gate: decades of prior
+  art (IETF adoption calls, PEPs, RFC processes, proposal repos,
+  merge-blocking work-item policies), always scoped to big
+  changes; Ghostty aimed it at the agent flood in Jan 2026 and
+  ~30 projects adopted it within months (LangChain now gates all
+  external PRs); Ghostty itself already pivoted to vouching
+  people. Still unnamed and untheorized; none of the gates changes
+  what "done" means. Supersedes the "one maintainer" framing in
+  claims-audit.md and the earlier #1.
+
 ## Open research questions
 
-- Has anyone already revised a work methodology for the agent era?
-  This is the first research task; until it is done, the claim in
-  [#1](../forum-drafts/0001-the-problem.md) stays a question, not a
-  fact.
 - Victor Papanek, *Design for the Real World* — first planned
   annotation. Its argument about designing for real needs versus
   manufactured wants crosses this methodology's argument about
-  problems versus prescribed fixes.
+  problems versus prescribed fixes. (claims-audit.md caught #1's
+  earlier gloss — "unexamined problems" — bending him; #1 now says
+  "wrong problems".)
 - Does any organization publish acceptance criteria for its own work
   and report against them? Flagged in the prior-art research; no
-  closer of that loop found yet.
+  closer of that loop found yet. Closest shipped mechanism:
+  CAPA effectiveness verification (closed, compliance-driven) —
+  see claims-audit.md.
+- Why did IBIS fail for forty years despite the right ontology, and
+  what does this methodology do differently? Raised in
+  claims-audit.md; the book owes the reader that answer.
