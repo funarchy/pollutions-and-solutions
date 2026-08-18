@@ -64,9 +64,9 @@ don't have a word for "firewall."
 
 ## Your gate is older than your programming language
 
-Here's what none of the thirty adopters mentioned, probably
-because none of them knew: this rule has been running serious
-institutions for decades.
+Here's what none of the adopters mentioned, probably because none
+of them knew: this rule has been running serious institutions for
+decades.
 
 The IETF won't move your draft toward a standard until a working
 group [adopts it](https://www.rfc-editor.org/rfc/rfc7221.html) —
@@ -155,7 +155,7 @@ and strangers were the entire point.
 
 ## The other answer: shoot the robots
 
-While thirty projects were copying the gate, the two flagship
+While the gate was spreading by copy-paste, the two flagship
 open-source game engines reached for something blunter. Bevy
 declared all AI-generated contributions unmergeable — code,
 textures, audio, everything. Godot, drowning in more than 4,600
@@ -202,7 +202,7 @@ down as a problem.
 
 ## The half nobody touched
 
-Now the part that none of the thirty policies, none of the
+Now the part that none of the copied policies, none of the
 taxonomies, and none of the think pieces lay a finger on.
 
 Every gate in this story — 1996 or 2026, problem, person, or
@@ -225,30 +225,24 @@ long, the onboarding that confuses, the ecosystem that fragments —
 have no repro steps to re-run, and in the median team no record at
 all: nothing was ever written down that *could* close on evidence.
 
-Watch it happen to the best. Bevy — the engine from the ban
-section — runs one of the most disciplined records in open source:
-three years of world-class design discussion behind its
-next-generation scene system, and a chain of custody most projects
-can only envy. The
-[pull request](https://github.com/bevyengine/bevy/pull/23413) that
-landed the new system says "Part of
-[#23030](https://github.com/bevyengine/bevy/issues/23030)." Follow
-the link. You arrive at a typed artifact with staffed experts,
-linked design documents, and a formal lifecycle. Its type is Goal.
-Its opening words are "Bevy needs." And its terminal state — the
-best ending this record can express — is "Completed."
+A problem gate on the front door with "done means shipped" out the
+back is a bouncer guarding a club with no walls. The full turn has
+two halves: **problems in, disappearance out.** Solutions demoted
+to what they always were — means. If your record can't say which
+problems are actually gone, your gate is theater with better
+paperwork.
 
-Nothing here is sloppy, and that is exactly the point. A goal is a
-fine thing to have, and this is goal governance done better than
-most companies manage. But a goal is an artifact that *completes*.
-A problem is an artifact that *dies*. "Bevy needs a scene system
-that..." is a prescription with its problems folded into the word
-"needs" — the blocked editor and the fragmented ecosystem live one
-link deeper, as narrative inside a discussion, typed as nothing.
-So every "done" in that immaculate chain certifies construction:
-built, migrated, completed. You can finish a goal. You can't kill
-one. And a record whose deepest artifact is a goal will never tell
-you whether the world changed.
+Now the last exhibit, and it's not who you think — it's me. Our
+team runs problem-first with tooling: typed problem reports,
+required fields, fixes that must name the problem they answer.
+The entry half of everything this essay preaches, built and
+enforced. I suggested the method. I built the tool. I gave the
+little speeches. And while writing this essay I went looking for
+our other half — one record, anywhere, of a problem closed
+because we checked it was *gone* — and found nothing. We never
+measured. Done meant merged for us too. I wrote the sermon about
+walls while proudly polishing a beautiful door. Nobody caught it,
+including me, until this paragraph.
 
 Shipping a fix and killing a problem are two different events. The
 one industry that watches whether the problem *comes back* before
@@ -256,13 +250,6 @@ closing the record is the one where
 [a regulator fines you](https://www.symestic.com/en-us/what-is/a3-problem-solving)
 for skipping the check. Everyone else verifies the fix, assumes
 the funeral, and calls it progress.
-
-A problem gate on the front door with "done means shipped" out the
-back is a bouncer guarding a club with no walls. The full turn has
-two halves: **problems in, disappearance out.** Solutions demoted
-to what they always were — means. If your record can't say which
-problems are actually gone, your gate is theater with better
-paperwork.
 
 ## This was never about software
 
@@ -279,19 +266,20 @@ PTA's flood is in the mail.
 
 ## Steal it
 
-Full disclosure, since this essay argues for disclosure of
-another kind: we are not neutral. We run our own work through this
-gate, we're writing
-[a book](https://github.com/funarchy) about the methodology behind
-it, and we're building tooling for teams that want the discipline
-without the paperwork. Judge the argument, not the wallet.
+Full disclosure, since this essay argues for disclosure of another
+kind: I am not neutral, and I am not an expert — my full CV is the
+confession two sections up. I'm writing
+[a book](https://github.com/funarchy) about the methodology and
+building tooling for teams that want the discipline without the
+paperwork, and the first person my questions are aimed at is me.
+Judge the argument, not the author.
 
-But the gate itself needs nothing from us. It's three sentences in
-a contribution policy and a template with four required fields —
-thirty projects already stole it from one terminal emulator, and
-you can steal it from them. Just do the whole thing: type your
-problems, gate your solutions, and stop closing records that
-merely shipped.
+The gate itself needs nothing from any of us. It's three sentences
+in a contribution policy and a template with four required
+fields — thirty projects already stole it from one terminal
+emulator, and you can steal it from them. Just do the whole thing,
+including the part I skipped: type your problems, gate your
+solutions, and stop closing records that merely shipped.
 
 The problems were always the scarce, human part. The problem gate
 is your front door finally admitting it.

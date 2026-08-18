@@ -118,8 +118,14 @@ territory — not everything is a pollution.)
 Concede QA and A/B by name. Then the sharpened claim: evidence
 attaches to solutions; the default record closes problems as a
 side effect of merging; non-reproducible problems mostly have no
-record at all; only the regulated watch for return. The Bevy case
-carries the demonstration.
+record at all; only the regulated watch for return. The
+demonstration in the essay is the self-case: our own shop built
+the entry half and never measured the exit half — self-directed
+only, no other person exposed. The Bevy goal-root case above
+stays here as book groundwork, not essay material. Placement rule
+from that review: punch up at platforms and defaults, punch
+inward at ourselves, never sideways at a named community's
+internal tooling.
 
 ## Open edge
 
