@@ -47,10 +47,10 @@ by Will McGugan spread alongside it, and LangChain universalized
 the rule for *all* outside contributions, human or machine, with
 the most honest sentence any policy file has produced this year:
 ["Mass automated contributions represent a denial-of-service
-attack on our human effort."](https://github.com/langchain-ai/.github/blob/main/CONTRIBUTING.md)
+attack on our human effort."](https://github.com/langchain-ai/.github/blob/b4b3a0ad672c25aa87b30ef74468a204e8743628/CONTRIBUTING.md)
 The hapi.js project wrote the best gloss of what "accepted" means:
 the problem is real, the approach has been discussed, and a human
-has already decided the work is worth doing.
+on the team has already decided the work is worth doing.
 
 So what did we collectively call this thing that thirty-odd
 projects adopted in a few months? Nothing. The practitioners
@@ -116,7 +116,7 @@ was.
 
 Twelve days after writing the most-copied contribution rule of the
 year, Hashimoto replaced it. Ghostty's
-[current policy](https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md)
+[current policy](https://github.com/ghostty-org/ghostty/blob/7f62fe70a288c5d35ebd3097e75c46017950bcc7/AI_POLICY.md)
 gates *people*: a first-time contributor opens a discussion, a
 maintainer vouches for them, and unvouched submissions close
 automatically. Gate the person, not the problem. So the year's
@@ -176,8 +176,7 @@ whether true or not, and honest people faced "a strong incentive
 to defect." The total ban quietly retreated to disclosure. And
 Godot? Godot is the project that has run a real problem gate for
 features since 2019 — the proposals repo from the genealogy above.
-Its new policy [doesn't mention that gate
-once](https://godotengine.org/article/contribution-policy-2026/).
+Its new policy doesn't mention that gate once.
 The most successful problem-gate operator in software met the
 flood and reached for an origin ban and a tenure rule instead.
 Maybe they judged their flood differently. Or maybe you can't
@@ -205,7 +204,7 @@ down as a problem.
 Now the part that none of the copied policies, none of the
 taxonomies, and none of the think pieces lay a finger on.
 
-Every gate in this story — 1996 or 2026, problem, person, or
+Every gate in this story — 1990s or 2026, problem, person, or
 provenance — gates *entry*. Not one of them changes what "done"
 means.
 
@@ -234,8 +233,8 @@ paperwork.
 
 Now the last exhibit, and it's not who you think — it's me. Our
 team has been trying problem-first with tooling: typed problem
-reports,
-required fields, fixes that must name the problem they answer.
+reports, required fields, fixes that must name the problem they
+answer.
 The entry half of everything this essay preaches, built and
 enforced. I suggested the method. I built the tool. I gave the
 little speeches. And while writing this essay I went looking for
