@@ -78,7 +78,18 @@ it exists and what it proved. No names, no paths.
   external PRs); Ghostty itself already pivoted to vouching
   people. Still unnamed and untheorized; none of the gates changes
   what "done" means. Supersedes the "one maintainer" framing in
-  claims-audit.md and the earlier #1.
+  claims-audit.md and the earlier #1. Same-day addendum: academic
+  taxonomies have now categorized (not named) the gate — the
+  window is weeks.
+- [the-ban.md](the-ban.md) (2026-08-18) — the origin gate, the
+  gate's second rival: Godot's June 2026 near-total AI ban
+  (owning the 2019 proposals gate and never mentioning it once —
+  plus a tenure-keyed person gate) and Bevy's ban-and-retreat
+  ("we could not fairly and reliably enforce or adjudicate this
+  policy"). Three-gate map: problem / person / provenance — only
+  the first is checkable against the world. Concedes what no gate
+  fixes (review capacity for wanted work) and records the Bevy
+  detail that argues against us: they ban AI-written issues.
 
 ## Open research questions
 
@@ -96,3 +107,7 @@ it exists and what it proved. No names, no paths.
 - Why did IBIS fail for forty years despite the right ontology, and
   what does this methodology do differently? Raised in
   claims-audit.md; the book owes the reader that answer.
+- Where does agent help with problem-capture end and generated
+  slop begin? Bevy bans AI-written issues; curl drowned in
+  problem-shaped slop; our thesis needs agent-assisted capture.
+  The line is undrawn — see the-ban.md.

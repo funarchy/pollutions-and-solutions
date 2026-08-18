@@ -155,3 +155,50 @@ survives untouched — and matters more:
   some of the most drive-by-flooded repos on the planet. That is a
   natural experiment. Watch what it does to their issue quality and
   their contributor count.
+
+## Addendum, the same evening: the taxonomies arrived
+
+This note was gathered on the morning of 2026-08-18. By evening,
+one of its sentences was dead. Good. That's the clock, measured.
+
+We wrote: "The taxonomy reports don't even have a category for
+it." True for the industry surveys we checked. False for academia,
+which arrived while we were looking elsewhere:
+
+- [arXiv:2603.26487](https://arxiv.org/abs/2603.26487) — "To Ban
+  or not to Ban? How Open Source Projects Govern GenAI
+  Contributions" (Yang, He & Zhou; submitted March 27, revised
+  July 30, 2026). Twelve governance strategies, and the gate is
+  one of them: strategy C1, "Scope and Intentionality Control,"
+  including "PRs must have an associated actionable Issue." The
+  gate is now a taxonomy cell. Read the label again, though:
+  nobody will ever march under a banner that says "Scope and
+  Intentionality Control." Categorized is not named.
+- [arXiv:2607.04003](https://arxiv.org/abs/2607.04003) — "'AI Slop
+  is DDoSing Open Source'" (Afroz et al., July 4, 2026). Eleven
+  remediation strategies; one ("pre-review contribution gates")
+  brushes the gate, and one — "shifting the unit of review from
+  code to intent" — is a single conceptual step from this
+  project's thesis. Unit-of-review-to-intent is a cousin of
+  unit-of-record-to-problem. Whoever wrote that sentence is one
+  follow-up paper away from the chapter we haven't published.
+- [arXiv:2605.16706](https://arxiv.org/abs/2605.16706) — Hora &
+  Robbes (v2, July 13, 2026). Sorts AI policies into welcome /
+  permitted / discouraged, plus disclosure, plus
+  human-in-the-loop — and has no category for pre-approval at all.
+  A citable absence.
+- And the synthesis journalism has started:
+  [codenote.net](https://codenote.net/en/posts/oss-ai-slop-contribution-policy-shift/)
+  walks curl, Ghostty, and tldraw through the whole policy shift —
+  descriptive end to end, names nothing.
+
+What survives, stated precisely so the essay can cite it:
+descriptive taxonomies exist; a name that carries does not; a
+theory of the unit — problem versus person versus intent — does
+not; an account of what "done" means, still nowhere; the genealogy
+above, still published by nobody else.
+
+What changes: the clock. Two academic groups are actively revising
+papers in this exact space; one revised three weeks before this
+addendum. The window is weeks, not months. The essay is drafted
+next door in [essays/](../essays/) — go argue with it.
