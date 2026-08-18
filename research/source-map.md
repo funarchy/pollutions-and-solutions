@@ -90,6 +90,17 @@ it exists and what it proved. No names, no paths.
   the first is checkable against the world. Concedes what no gate
   fixes (review capacity for wanted work) and records the Bevy
   detail that argues against us: they ban AI-written issues.
+- [closure-in-the-wild.md](closure-in-the-wild.md) (2026-08-18) —
+  born from a review objection (QA verifies, A/B tests measure):
+  concedes both, sharpens the claim — verification attaches to
+  solutions, the default record auto-closes problems on merge
+  (Bugzilla's 1998 VERIFIED state vs "fixes #123"), non-repro
+  problems mostly have no record at all. Case study: three years
+  of Bevy BSN (founder involved from day two) — a disciplined
+  solution chain bottoming out in a typed `C-Goal` whose terminal
+  state is "Completed": goals complete, problems die, and nothing
+  in that record can die. Framing rule: goals aren't the villain;
+  the type of the root is.
 
 ## Open research questions
 

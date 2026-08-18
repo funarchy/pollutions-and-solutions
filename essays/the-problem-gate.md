@@ -205,17 +205,57 @@ down as a problem.
 Now the part that none of the thirty policies, none of the
 taxonomies, and none of the think pieces lay a finger on.
 
-Every gate in this story — 1996 or 2026, problem or person — gates
-*entry*. Not one of them changes what "done" means. The problem
-gets accepted, the fix ships, the record closes. Closed on what
-evidence? None. Shipping a fix and killing a problem are two
-different events, and almost every process on earth celebrates the
-first while assuming the second. The one industry that actually
-verifies a problem *died* — that watches whether the defect comes
-back before closing the record — is the one where
+Every gate in this story — 1996 or 2026, problem, person, or
+provenance — gates *entry*. Not one of them changes what "done"
+means.
+
+And before you object: yes, teams verify. QA re-runs the repro
+steps against the fix and flips the ticket to Verified. Product
+orgs A/B-test the feature against a metric. Where checking is
+cheap or the company is rich, evidence exists — about the
+*solution*. Does the fix work. Does the metric move. Now ask what
+closes the *problem's* record, and watch the trick: on the world's
+default forum for working together, typing "fixes #123" into a
+solution closes the problem record automatically, at the instant
+of merge. Nobody even clicks. The bug tracker of 1998 had a
+VERIFIED state standing between "fixed" and "closed"; the 2026
+default dropped the state and wired closure to shipping. And the
+problems that aren't reproducible defects — the queue that's too
+long, the onboarding that confuses, the ecosystem that fragments —
+have no repro steps to re-run, and in the median team no record at
+all: nothing was ever written down that *could* close on evidence.
+
+Watch it happen to the best. Bevy — the engine from the ban
+section — runs one of the most disciplined records in open source:
+three years of world-class design discussion behind its
+next-generation scene system, and a chain of custody most projects
+can only envy. The
+[pull request](https://github.com/bevyengine/bevy/pull/23413) that
+landed the new system says "Part of
+[#23030](https://github.com/bevyengine/bevy/issues/23030)." Follow
+the link. You arrive at a typed artifact with staffed experts,
+linked design documents, and a formal lifecycle. Its type is Goal.
+Its opening words are "Bevy needs." And its terminal state — the
+best ending this record can express — is "Completed."
+
+Nothing here is sloppy, and that is exactly the point. A goal is a
+fine thing to have, and this is goal governance done better than
+most companies manage. But a goal is an artifact that *completes*.
+A problem is an artifact that *dies*. "Bevy needs a scene system
+that..." is a prescription with its problems folded into the word
+"needs" — the blocked editor and the fragmented ecosystem live one
+link deeper, as narrative inside a discussion, typed as nothing.
+So every "done" in that immaculate chain certifies construction:
+built, migrated, completed. You can finish a goal. You can't kill
+one. And a record whose deepest artifact is a goal will never tell
+you whether the world changed.
+
+Shipping a fix and killing a problem are two different events. The
+one industry that watches whether the problem *comes back* before
+closing the record is the one where
 [a regulator fines you](https://www.symestic.com/en-us/what-is/a3-problem-solving)
-for skipping the check. Everyone else counts fixes shipped and
-calls it progress.
+for skipping the check. Everyone else verifies the fix, assumes
+the funeral, and calls it progress.
 
 A problem gate on the front door with "done means shipped" out the
 back is a bouncer guarding a club with no walls. The full turn has
