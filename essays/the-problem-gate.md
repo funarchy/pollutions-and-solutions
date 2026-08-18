@@ -104,8 +104,8 @@ Same mechanism, inverted economics, and nobody named the flip.
 So let's name it. **The problem gate**: no solution enters until a
 human has accepted the problem it claims to kill.
 
-Not an AI ban — Ghostty's maintainers use AI daily. Not a
-disclosure rule — disclosure tells you how the sausage was made
+Not an AI ban — Ghostty's own policy says the project is written
+"with plenty of AI assistance." Not a disclosure rule — disclosure tells you how the sausage was made
 and changes nothing about the pile of sausages. Not a fence — rate
 limits and trust tiers cut *volume*. The problem gate changes the
 *type*: your front door stops accepting answers and starts
@@ -116,8 +116,8 @@ was.
 
 Twelve days after writing the most-copied contribution rule of the
 year, Hashimoto replaced it. Ghostty's
-[current policy](https://github.com/ghostty-org/ghostty/blob/7f62fe70a288c5d35ebd3097e75c46017950bcc7/AI_POLICY.md)
-gates *people*: a first-time contributor opens a discussion, a
+[current rules](https://github.com/ghostty-org/ghostty/blob/7f62fe70a288c5d35ebd3097e75c46017950bcc7/CONTRIBUTING.md)
+gate *people*: a first-time contributor opens a discussion, a
 maintainer vouches for them, and unvouched submissions close
 automatically. Gate the person, not the problem. So the year's
 most-copied rule is one its own author already considers
