@@ -23,3 +23,5 @@ open questions live here alongside the draft.
 - [research/](research/) — non-binding groundwork:
   [source map](research/source-map.md) of everything that already
   exists, and research notes as they accumulate.
+- [essays/](essays/) — standalone public pieces, drafted here and
+  published on funarchy.org; the book's ideas sent ahead as scouts.
