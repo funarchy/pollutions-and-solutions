@@ -24,6 +24,6 @@ that the shop is not open yet today"), which is noise.
 
 ## Acceptance criteria
 
-The book states what a routine is and how routines relate to
+The methodology states what a routine is and how routines relate to
 pollutions — including whether a routine is itself a standing
 solution to a standing pollution, or a genuinely separate thing.

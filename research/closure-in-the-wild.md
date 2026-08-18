@@ -6,7 +6,8 @@ None" — and named the counter-examples out loud: QA teams
 reproduce bugs, A/B tests ask whether the feature answered the
 problem. Correct on both counts. The methodology working on
 itself: objection recorded, claim sharpened, receipts below.
-Non-binding groundwork: the book may cite it; it decides nothing.
+Non-binding groundwork: the methodology may cite it; it decides
+nothing.
 
 ## Where verification actually lives
 
@@ -122,7 +123,8 @@ record at all; only the regulated watch for return. The
 demonstration in the essay is the self-case: our own shop built
 the entry half and never measured the exit half — self-directed
 only, no other person exposed. The Bevy goal-root case above
-stays here as book groundwork, not essay material. Placement rule
+stays here as methodology groundwork, not essay material.
+Placement rule
 from that review: punch up at platforms and defaults, punch
 inward at ourselves, never sideways at a named community's
 internal tooling.
@@ -135,4 +137,5 @@ part is disappearance evidence for everything else: the pollution
 form's "how you'll know it's gone" written at report time is the
 proposed answer, and CAPA's effectiveness window is the proven
 mechanism to borrow. What that looks like concretely, per domain,
-is a book chapter and a Space design question, not a settled fact.
+is methodology R&D and a Space design question, not a settled
+fact.

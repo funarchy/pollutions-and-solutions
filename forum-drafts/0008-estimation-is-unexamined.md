@@ -24,6 +24,6 @@ worlds: commitments without a method, dates without an author.
 
 ## Acceptance criteria
 
-The book takes a position on estimation in problem-first work: what
+The methodology takes a position on estimation in problem-first work: what
 may be estimated (solutions? tasks? never pollutions?), by whom, and
 what the estimate is for.

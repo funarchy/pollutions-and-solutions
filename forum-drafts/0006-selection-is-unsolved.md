@@ -24,7 +24,7 @@ because no step ever made the selection explicit.
 
 ## Acceptance criteria
 
-The book describes a selection mechanism (or an honest minimal
+The methodology describes a selection mechanism (or an honest minimal
 stance) that says how pollutions get picked up, keeps the graveyard
 visible, and does not turn priority into a gate on reporting or
 proposing.

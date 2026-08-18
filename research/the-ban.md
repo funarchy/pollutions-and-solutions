@@ -2,8 +2,8 @@
 
 Research note, gathered 2026-08-18 — same day as the addendum to
 [the-gate.md](the-gate.md), and a follow-up to it: the gate has a
-second rival. Non-binding groundwork: the book may cite it; it
-decides nothing.
+second rival. Non-binding groundwork: the methodology may cite
+it; it decides nothing.
 
 Verdict up front: the two flagship open-source game engines
 answered the flood by gating neither the problem nor the person
@@ -51,7 +51,7 @@ And here is the part that made us sit up: **the policy never
 mentions the proposals repo.** The most successful problem-gate
 operator in software met the flood and reached for an origin ban
 and a tenure rule — not for its own gate. Two readings, both
-honest, both belong in the book:
+honest, both belong in the record:
 
 - Ours: the gate had no name and no theory, so even its most
   successful operator didn't recognize it as a general intake
@@ -109,7 +109,8 @@ problem-capture is the flip that finally makes problem-as-record
 viable. Both can be true — typed fields, checkable claims, and a
 human owning the report are supposed to be the difference — but
 "supposed to" is a hypothesis, not a result. Open question, owed
-to the book and to Space's design: where exactly does agent help
+to the methodology and to Space's design: where exactly does
+agent help
 with capture end and generated slop begin? Nobody has drawn that
 line. We have to, or Bevy's experience is the rebuttal to our
-best chapter.
+best argument.

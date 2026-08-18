@@ -22,6 +22,6 @@ scale.
 
 ## Acceptance criteria
 
-The book states what a task is, how it relates to pollutions and
+The methodology states what a task is, how it relates to pollutions and
 solutions, and whether a task may prescribe (and if so, why that is
 safe there and not elsewhere).

@@ -23,6 +23,6 @@ the old process with new words.
 
 ## Acceptance criteria
 
-The book takes a position on cadence: whether problem-first work
+The methodology takes a position on cadence: whether problem-first work
 needs a rhythm at all, what the rhythm coordinates if it does, and
 what replaces the planning meeting.

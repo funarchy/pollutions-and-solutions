@@ -3,8 +3,8 @@
 Research note, gathered 2026-08-18. Follow-up to
 [claims-audit.md](claims-audit.md): #1 said one maintainer built
 the "no solution without an accepted problem" gate. That smelled
-too lonely, so we went back in. Non-binding groundwork: the book
-may cite it; it decides nothing.
+too lonely, so we went back in. Non-binding groundwork: the
+methodology may cite it; it decides nothing.
 
 Verdict up front: the gate is decades old, it was always scoped to
 big changes, one maintainer aimed it at the agent flood in January
@@ -149,8 +149,8 @@ survives untouched — and matters more:
 
 - Problem-gate or person-gate? Ghostty's pivot to vouching says
   trust-in-people beat trust-in-problems for at least one project.
-  The book has to argue why the problem is the right unit — or
-  concede where it isn't.
+  The methodology has to argue why the problem is the right unit —
+  or concede where it isn't.
 - LangChain is running the universal gate right now, at scale, on
   some of the most drive-by-flooded repos on the planet. That is a
   natural experiment. Watch what it does to their issue quality and
@@ -181,7 +181,7 @@ which arrived while we were looking elsewhere:
   code to intent" — is a single conceptual step from this
   project's thesis. Unit-of-review-to-intent is a cousin of
   unit-of-record-to-problem. Whoever wrote that sentence is one
-  follow-up paper away from the chapter we haven't published.
+  follow-up paper away from the theory we haven't published.
 - [arXiv:2605.16706](https://arxiv.org/abs/2605.16706) — Hora &
   Robbes (v2, July 13, 2026). Sorts AI policies into welcome /
   permitted / discouraged, plus disclosure, plus

@@ -4,9 +4,10 @@ Research note, gathered 2026-08-17 — the audit
 [#1](../forum-drafts/0001-the-problem.md) now leans on: we went
 after our own manifesto's claims before somebody else could.
 Written in
-the book's voice; the facts and sources are exactly as the
+the project's voice; the facts and sources are exactly as the
 researchers delivered them, only the prose has an attitude.
-Non-binding groundwork: the book may cite it; it decides nothing.
+Non-binding groundwork: the methodology may cite it; it decides
+nothing.
 
 Here's what happened. We wrote draft #1: "collaborative work runs
 solution-first, nobody records problems, and nobody has fixed this
@@ -30,7 +31,7 @@ wall, and the actual work runs off a task list. The problem and the
 work live in different rooms and never visit each other. And —
 save one exception you'll meet later, wearing a compliance badge —
 "done" never means "the problem is gone." Done means "the fix
-shipped." Those are two different events, and this entire book
+shipped." Those are two different events, and this entire project
 stands on the difference.
 
 ## Where we lied
@@ -131,7 +132,7 @@ flagship tool is dead
 ([eight2late](https://eight2late.com/2009/07/08/the-what-and-whence-of-issue-based-information-systems/)).
 Problem-first *rhetoric* won everywhere. Problem-as-artifact
 *tooling* won nowhere, not once. That is the real mystery, and the
-book owes the reader an answer, not a detour.
+methodology owes the reader an answer, not a detour.
 
 ## The landscape, one honest list
 
@@ -270,11 +271,11 @@ history.
 - The gate spread — thirty-odd adopters by August 2026
   ([the-gate.md](the-gate.md)) — and still has no name and no
   theory. And Ghostty itself pivoted from gating problems to
-  vouching people. Problem-gate or person-gate: the book has to
-  argue why the problem is the right unit. Whoever theorizes it
+  vouching people. Problem-gate or person-gate: the methodology
+  has to argue why the problem is the right unit. Whoever theorizes it
   first is the author.
 - What CAPA's effectiveness check actually verifies, and how much
   of it transfers to an open, public, any-domain record.
 - Why IBIS, holding the right ontology, failed for forty years —
   and what we are doing differently. Honest answer so far: we don't
-  know. The book owes the reader this one.
+  know. We owe the reader this one.

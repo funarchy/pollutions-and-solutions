@@ -1,8 +1,8 @@
 # Source map
 
 Annotated inventory of everything that already exists about the
-methodology. Research notes are non-binding groundwork: the book may
-cite them; they decide nothing.
+methodology. Research notes are non-binding groundwork: the
+methodology may cite them; they decide nothing.
 
 ## Public sources
 
@@ -68,7 +68,7 @@ it exists and what it proved. No names, no paths.
   problem-as-object + bound solutions + disappearance-verified
   closure + open cross-domain use together. Its suggested edits
   were applied in the 2026-08-18 rewrite of #1; the note itself is
-  written in the book's voice.
+  written in the project's voice.
 - [the-gate.md](the-gate.md) (2026-08-18) — genealogy of the
   "no solution without an accepted problem" gate: decades of prior
   art (IETF adoption calls, PEPs, RFC processes, proposal repos,
@@ -117,7 +117,7 @@ it exists and what it proved. No names, no paths.
   see claims-audit.md.
 - Why did IBIS fail for forty years despite the right ontology, and
   what does this methodology do differently? Raised in
-  claims-audit.md; the book owes the reader that answer.
+  claims-audit.md; the methodology owes the reader that answer.
 - Where does agent help with problem-capture end and generated
   slop begin? Bevy bans AI-written issues; curl drowned in
   problem-shaped slop; our thesis needs agent-assisted capture.

@@ -11,10 +11,7 @@ pollution disappear.
 This repository is the home of that methodology, under research
 and development: theory, prior art, essays, and open questions
 live here; the proof and the implementation live in
-[Funarchy Space](https://github.com/funarchy/space). A book may or
-may not ever be distilled from this — the chapter list we once
-invented was itself a solution without pollutions, and it sits in
-`book/` as dormant material until real pollutions demand it.
+[Funarchy Space](https://github.com/funarchy/space).
 
 ## Map
 
@@ -24,9 +21,8 @@ invented was itself a solution without pollutions, and it sits in
 - [essays/](essays/) — standalone public pieces, drafted here and
   published on funarchy.org; the methodology's ideas sent ahead as
   scouts.
-- [book/](book/) — dormant: the [voice contract](book/voice.md)
-  (still binding for everything written here) and a suspended
-  outline.
+- [voice.md](voice.md) — the voice contract, binding for
+  everything written here.
 - [research/](research/) — non-binding groundwork:
   [source map](research/source-map.md) of everything that already
   exists, and research notes as they accumulate.

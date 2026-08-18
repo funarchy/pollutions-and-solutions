@@ -24,6 +24,6 @@ people file fake pollutions and the problem-first discipline erodes.
 
 ## Acceptance criteria
 
-The book draws the boundary explicitly: either it shows how
+The methodology draws the boundary explicitly: either it shows how
 opportunities are honestly expressed as pollutions, or it names the
 third thing and its rules.

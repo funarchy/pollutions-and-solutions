@@ -24,9 +24,10 @@ which is exactly the claim (#1) that most needs testing.
 
 ## Acceptance criteria
 
-A book a person outside software can read and apply to their own
-process, written with zero tool vocabulary, with the known unclear
-areas either resolved in the text or standing as open pollutions.
+A telling a person outside software can read and apply to their
+own process, written with zero tool vocabulary, with the known
+unclear areas either resolved in the text or standing as open
+pollutions.
 
-The book developed in this repository is the standing solution to
-this pollution, itself "Part of #1".
+The methodology developed in this repository is the standing
+solution to this pollution, itself "Part of #1".
