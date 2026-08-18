@@ -233,7 +233,8 @@ problems are actually gone, your gate is theater with better
 paperwork.
 
 Now the last exhibit, and it's not who you think — it's me. Our
-team runs problem-first with tooling: typed problem reports,
+team has been trying problem-first with tooling: typed problem
+reports,
 required fields, fixes that must name the problem they answer.
 The entry half of everything this essay preaches, built and
 enforced. I suggested the method. I built the tool. I gave the
@@ -262,17 +263,24 @@ intervention gets airtime. A shop, a school board, a family
 deciding its rules: anywhere solutions are cheap and attention
 isn't, the same door works — and generated solutions are about to
 be cheap *everywhere*. Software just met the flood first. Your
-PTA's flood is in the mail.
+school committee's flood is already on its way.
 
 ## Steal it
 
 Full disclosure, since this essay argues for disclosure of another
-kind: I am not neutral, and I am not an expert — my full CV is the
-confession two sections up. I'm writing
-[a book](https://github.com/funarchy) about the methodology and
-building tooling for teams that want the discipline without the
-paperwork, and the first person my questions are aimed at is me.
-Judge the argument, not the author.
+kind: I am not neutral, and I am not an expert — my credentials
+are the confession two sections up. The methodology behind this
+essay is
+[developed in the open](https://github.com/funarchy/pollutions-and-solutions),
+and this essay is part of that development. The tool I'm building
+for teams that want the discipline without the paperwork has to
+solve three recorded problems before it deserves to exist:
+[#1](https://github.com/funarchy/space/blob/main/pollutions/0001-solutions-answer-nothing.md),
+[#2](https://github.com/funarchy/space/blob/main/pollutions/0002-knowledge-evaporates.md),
+and
+[#3](https://github.com/funarchy/space/blob/main/pollutions/0003-the-surface-fights-the-team.md)
+— written as problems, gated for solutions. The first person my
+questions are aimed at is me. Judge the argument, not the author.
 
 The gate itself needs nothing from any of us. It's three sentences
 in a contribution policy and a template with four required
