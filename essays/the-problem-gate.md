@@ -271,15 +271,11 @@ kind: I am not neutral, and I am not an expert — my credentials
 are the confession two sections up. The methodology behind this
 essay is
 [developed in the open](https://github.com/funarchy/pollutions-and-solutions),
-and this essay is part of that development. The tool I'm building
-for teams that want the discipline without the paperwork has to
-solve three recorded problems before it deserves to exist:
-[#1](https://github.com/funarchy/space/blob/main/pollutions/0001-solutions-answer-nothing.md),
-[#2](https://github.com/funarchy/space/blob/main/pollutions/0002-knowledge-evaporates.md),
-and
-[#3](https://github.com/funarchy/space/blob/main/pollutions/0003-the-surface-fights-the-team.md)
-— written as problems, gated for solutions. The first person my
-questions are aimed at is me. Judge the argument, not the author.
+and this essay is part of that development — alongside tooling
+that has to earn its existence the same way: problems recorded
+first, solutions only against them, everything mid-iteration and
+public. The first person my questions are aimed at is me. Judge
+the argument, not the author.
 
 The gate itself needs nothing from any of us. It's three sentences
 in a contribution policy and a template with four required
