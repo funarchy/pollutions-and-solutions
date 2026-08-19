@@ -202,3 +202,28 @@ What changes: the clock. Two academic groups are actively revising
 papers in this exact space; one revised three weeks before this
 addendum. The window is weeks, not months. The essay is drafted
 next door in [essays/](../essays/) — go argue with it.
+
+## Addendum two, 2026-08-19: Ghostty moved a third time
+
+Verified today against the repository itself (pinned commit
+7f62fe7): the vouch system now lives in
+[CONTRIBUTING.md](https://github.com/ghostty-org/ghostty/blob/7f62fe70a288c5d35ebd3097e75c46017950bcc7/CONTRIBUTING.md)
+— a "Vouch Request" discussion, a maintainer's `!vouch`, and
+automatic closing of unvouched pull requests — while
+[AI_POLICY.md](https://github.com/ghostty-org/ghostty/blob/7f62fe70a288c5d35ebd3097e75c46017950bcc7/AI_POLICY.md)
+has become disclosure and human-in-the-loop rules plus something
+new: a **public denouncement list.** "People who produce bad
+contributions that are clearly AI (slop) will be added to our
+public denouncement list... the list is public and may be used by
+other projects to be aware of bad actors." That is a fourth gate,
+and it isn't problem, person-you-vouch, or provenance — it is
+**reputation**, exportable between projects: a blacklist where
+the vouch is a whitelist. Nobody has theorized this one either.
+The same file now says the quiet part kindly: "It's the people,
+not the tools, that are the problem."
+
+Count the moves: issue-gate (January), vouch (February), vouch
+plus denouncement (by August). The most-copied policy author of
+2026 is A/B-testing gates in public — while the thirty projects
+that copied his January sentences still run the January version.
+The theory deficit isn't academic; the field is iterating blind.
