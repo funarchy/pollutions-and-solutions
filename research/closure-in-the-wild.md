@@ -111,7 +111,7 @@ artifact is a goal can verify construction and nothing else. The
 problem belongs *under* the goal, typed, so "done" has something
 in the world to check against. (Where goals fit in the
 methodology's own vocabulary is
-[draft #4](../forum-drafts/0004-not-everything-is-a-pollution.md)
+[draft #4](../pollution-drafts/0004-not-everything-is-a-pollution.md)
 territory — not everything is a pollution.)
 
 ## What the essay says now

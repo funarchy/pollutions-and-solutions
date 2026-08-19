@@ -1,7 +1,7 @@
 # Where we lied — and where we nailed it
 
 Research note, gathered 2026-08-17 — the audit
-[#1](../forum-drafts/0001-the-problem.md) now leans on: we went
+[#1](../pollution-drafts/0001-the-problem.md) now leans on: we went
 after our own manifesto's claims before somebody else could.
 Written in
 the project's voice; the facts and sources are exactly as the

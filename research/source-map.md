@@ -57,7 +57,7 @@ it exists and what it proved. No names, no paths.
 
 - [claims-audit.md](claims-audit.md) (2026-08-17) — the first
   research task, done: audits every claim in
-  [#1](../forum-drafts/0001-the-problem.md) against the field.
+  [#1](../pollution-drafts/0001-the-problem.md) against the field.
   Headlines: the solution-first claim survives only as a practice
   claim (prescriptions are orthodox; execution artifacts decay into
   task lists); "not re-integrated" is false for shops, movements,

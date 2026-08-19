@@ -1,7 +1,8 @@
 # Pollutions and Solutions
 
 This repo's mission is to solve
-[#1](forum-drafts/0001-the-problem.md) well.
+[#1](https://github.com/funarchy/pollutions-and-solutions/issues/1)
+well.
 
 A **pollution** is a problem, written down as a problem: what hurts,
 who it hurts, what it costs to ignore. Never a prescribed fix. A
@@ -15,9 +16,13 @@ live here; the proof and the implementation live in
 
 ## Map
 
-- [forum-drafts/](forum-drafts/) — problem drafts. #1 posts as
-  this repository's first issue at its public debut; `0002`–`0008`
-  are open questions under review — files, not a posting queue.
+- [pollution-drafts/](pollution-drafts/) — files are drafts; the
+  real pollutions are this repository's open issues. #1 is
+  posted; `0002`–`0008` are open questions under review — files,
+  not a posting queue.
+- [lifecycle.md](lifecycle.md) — the life of a problem: draft →
+  discussion → open → under review → closed. Merging never
+  closes.
 - [essays/](essays/) — standalone public pieces, drafted here and
   published on funarchy.org; the methodology's ideas sent ahead as
   scouts.
